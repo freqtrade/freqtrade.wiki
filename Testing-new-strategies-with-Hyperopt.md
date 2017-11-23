@@ -42,3 +42,7 @@ So the part of the strategy builder using the above setting looks like this:
 It checks if Hyperopt wants the RSI guard to be enabled for this round (`params['rsi']['enabled']` and if it is, then it will add a condition that says that RSI must be < than the value hyperopt picked for this evaluation, that is given in the `params['rsi']['value']`.
 
 That's it. Now you can add new parts of strategies to Hyperopt and it will try all the combinations with all different values in the search for best working algo.
+
+If you want to test an indicator that isn't used by the bot currently, you need to add it to `analyze.py` here:
+
+https://github.com/gcarq/freqtrade/blob/develop/freqtrade/analyze.py#L38
