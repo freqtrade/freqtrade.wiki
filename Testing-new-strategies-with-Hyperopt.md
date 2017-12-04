@@ -1,12 +1,11 @@
 What I would love to have more people do is take a look at out Hyperopt file here:
 
-https://github.com/gcarq/freqtrade/blob/develop/freqtrade/tests/test_hyperopt.py
+https://github.com/gcarq/freqtrade/blob/develop/freqtrade/optimize/hyperopt.py
 
 There is two places you need to change to add a new buy strategy for testing:
  
 First, the strategy is built here:
-
-https://github.com/gcarq/freqtrade/blob/develop/freqtrade/tests/test_hyperopt.py#L30
+https://github.com/gcarq/freqtrade/blob/develop/freqtrade/optimize/hyperopt.py#L174
 
 There you have two different type of indicators: what I call guards and triggers.
 
@@ -16,8 +15,7 @@ There you have two different type of indicators: what I call guards and triggers
 HyperOpt will, for each eval round, pick just ONE trigger, and possibly multiple guards. so that the constructed strategy is something like "buy exactly when close price touches lower bollinger band, BUT onlly if ADX > 10" so a combination of the above.
 
 After doing this, you need to add the new guards and triggers to be hyperopt parameters. You do this by adding them here:
-
-https://github.com/gcarq/freqtrade/blob/develop/freqtrade/tests/test_hyperopt.py#L105
+https://github.com/gcarq/freqtrade/blob/develop/freqtrade/optimize/hyperopt.py#L56
 
 If it's a trigger, you add one line to the 'trigger' choice group and that's it.
 
@@ -44,5 +42,4 @@ It checks if Hyperopt wants the RSI guard to be enabled for this round (`params[
 That's it. Now you can add new parts of strategies to Hyperopt and it will try all the combinations with all different values in the search for best working algo.
 
 If you want to test an indicator that isn't used by the bot currently, you need to add it to `analyze.py` here:
-
-https://github.com/gcarq/freqtrade/blob/develop/freqtrade/analyze.py#L38
+https://github.com/gcarq/freqtrade/blob/develop/freqtrade/analyze.py#L73-L92
