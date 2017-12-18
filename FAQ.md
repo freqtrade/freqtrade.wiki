@@ -14,3 +14,6 @@ Not quite. Trades are persisted to a database but the configuration is currently
 
 That's great. We have a nice backtesting and hyperoptimizing setup. See the tutorial [[here|Testing-new-strategies-with-Hyperopt]].
 
+#### Is there a setting to only SELL the coins being held and not perform anymore BUYS?
+
+You can use the `/forcesell all` command from Telegram.
