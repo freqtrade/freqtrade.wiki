@@ -1,1 +1,0 @@
-The content of this page has moved to [docs/hyperopt.md](https://github.com/gcarq/freqtrade/blob/develop/docs/hyperopt.md).
