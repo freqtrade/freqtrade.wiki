@@ -1,1 +1,2 @@
+- [Wiki-Home](https://github.com/freqtrade/freqtrade/wiki)
 - [Contributing](https://github.com/freqtrade/freqtrade/blob/develop/CONTRIBUTING.md)
