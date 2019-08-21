@@ -2,7 +2,7 @@
 - [Documentation](https://www.freqtrade.io)
 - [Contributing](https://github.com/freqtrade/freqtrade/blob/develop/CONTRIBUTING.md)
 - [Developer docs](https://github.com/freqtrade/freqtrade/tree/develop/docs)
-- Latest Release notes
+- [Release notes](https://github.com/freqtrade/freqtrade/releases)
   - [2019.7](https://github.com/freqtrade/freqtrade/releases/tag/2019.7)
   - [2019.6](https://github.com/freqtrade/freqtrade/releases/tag/2019.6)
   - [0.18.5](https://github.com/freqtrade/freqtrade/releases/tag/0.18.5)
