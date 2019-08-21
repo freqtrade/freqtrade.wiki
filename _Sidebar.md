@@ -3,6 +3,7 @@
 - [Contributing](https://github.com/freqtrade/freqtrade/blob/develop/CONTRIBUTING.md)
 - [Developer docs](https://github.com/freqtrade/freqtrade/blob/develop/docs/developer.md)
 - [FAQ](https://github.com/freqtrade/freqtrade/blob/develop/docs/faq.md)
+- [SQL Cheatsheet](https://github.com/freqtrade/freqtrade/blob/develop/docs/sql_cheatsheet.md)
 - [Release notes](https://github.com/freqtrade/freqtrade/releases)
   - [2019.7](https://github.com/freqtrade/freqtrade/releases/tag/2019.7)
   - [2019.6](https://github.com/freqtrade/freqtrade/releases/tag/2019.6)
