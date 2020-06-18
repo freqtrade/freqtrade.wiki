@@ -1,6 +1,6 @@
 Welcome to the freqtrade wiki!
 
-Our documentation is located the folder [/docs](https://github.com/freqtrade/freqtrade/blob/develop/docs/index.md).
+The documentation is located the folder [/docs](https://github.com/freqtrade/freqtrade/blob/develop/docs/index.md).
 
 A rendered version can be found on [freqtrade.io](https://freqtrade.io), which is hosted on readthedocs.org.
 
