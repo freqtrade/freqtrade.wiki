@@ -5,6 +5,8 @@
 - [FAQ](https://github.com/freqtrade/freqtrade/blob/develop/docs/faq.md)
 - [SQL Cheatsheet](https://github.com/freqtrade/freqtrade/blob/develop/docs/sql_cheatsheet.md)
 - [Release notes](https://github.com/freqtrade/freqtrade/releases)
+  - [2020.7](https://github.com/freqtrade/freqtrade/releases/tag/2020.7)
+  - [2020.6](https://github.com/freqtrade/freqtrade/releases/tag/2020.6)
   - [2020.5](https://github.com/freqtrade/freqtrade/releases/tag/2020.5)
   - [2020.4](https://github.com/freqtrade/freqtrade/releases/tag/2020.4)
   - [2020.3](https://github.com/freqtrade/freqtrade/releases/tag/2020.3)
